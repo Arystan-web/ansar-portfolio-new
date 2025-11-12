@@ -1,0 +1,3 @@
+{
+  "info": "Import this dashboard to Grafana and bind your PostgreSQL datasource. Placeholder dashboard for telemetry."
+}
